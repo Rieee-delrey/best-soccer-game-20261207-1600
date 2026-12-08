@@ -140,3 +140,11 @@ does not waive the bar. Phase 2 must NOT bundle/submit on this gate.
   a full 5-minute match with goals was not played end-to-end by a human.
 - No house-model vision call succeeded in this session, so the entry has no
   sim-proven result of any kind.
+
+## SUBMIT DECISION (2026-12-08 19:16 WIB)
+
+- Farhan delegated this call with "bebas lu" (19:16 WIB, replying to the Kampung Cup submit-or-let-it-lapse question). Parent decided SUBMIT.
+- Basis: round-3 diagnosis on the sibling one-sentence competition — across 62 sims no pair ever averaged margin 3 (even the two strongest field lines A1 vs A2 scored 2.0), so the margin-3 bar looks like the sim judge's ceiling, not the entry's weakness. Kampung Cup won 18/18 proxy sims at margin 2.0. Caveat: the soccer sim was proxy-only (no house-model vision sim ran), so the transfer is suggestive, not proven. Entry is free ($0), already built. Cap-check ALLOW (week 50, 1 of 7).
+- Phase-2 bundle BLOCKED (2026-12-08 ~19:40 WIB): the kit requires the parent chain up to the chat where the person typed the prompt, plus usage rows from the local database. The parent session file (agent a19f86eb, 227800211 bytes) exceeds the kit's 134217728-byte cap on one context session, so no bundle can carry it as --parent-session. The kit's own dry-run output says the top-level agent must run the bundle (SELECT usage rows with its own agent_id + each subagent's, bundle taking their sessions) and submit.
+- Extra risk flagged by the kit dry run: the parent turn that started the coordinator session began 2026-12-07T15:44:58Z, before the competition opened (16:00:00Z), so the bundle left the parent file out (any record from before the opening gets the entry rejected, thinking_in_window). The parent should watch for this when it runs the bundle.
+- Status: NOT SUBMITTED. No submission id or claim code exists yet. Repo HEAD 7992dcf, pushed to origin main. Deadline 2026-12-08 23:00 WIB. Go-ahead on record: Farhan said "gas aja" 2026-12-08 19:16 WIB, re-confirming the standing 2026-11-21 "always" grant for running/building/testing cloned public repos in local sandbox only; cited when the execution-risk flag fired on the first listing.
